@@ -3,6 +3,7 @@
 All knowledge about WT models methods you need!
 
 REMEMBER THIS PROJECT IS STILL UNDER DEVELOPMENT AND MAY CONTAIN NOT CONFIRMED OR INCOMPLETE INFORMATIONS
+
 REMEMBER EXPORTING THE MODELS FROM GAME IS PROHIBITED AND I DO NOT ENCOURAGE ANYBODY TO DO THIS.
 
 Credits to original creators of things mentioned here will be available at the end of this README.md file
@@ -36,12 +37,12 @@ Of course there are more files for each model, for example as xxx_dm which also 
 # 2. Required software
 
 Software you need:
-WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
-Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
+- WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
+- Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
 
 Tools to export 3D models:
-(EASY WAY) Ninja Ripper: Fan made software that can export 3D models from most of games. It can export 3D models from CDK. Require special Blender Plug-In installed.
-(HARD WAY) Dagor Asset Explorer: Fan made software that can dig into .grp files and export nearly everything from them.
+- (EASY WAY) Ninja Ripper: Fan made software that can export 3D models from most of games. It can export 3D models from CDK. Require special Blender Plug-In installed.
+- (HARD WAY) Dagor Asset Explorer: Fan made software that can dig into .grp files and export nearly everything from them.
 
 # 3. Exporting via Ninja Ripper (Easy)
 Follow the steps written below (tutorial for Blender version):
@@ -80,11 +81,16 @@ TODO
 # Original files:
 
 [Dagor-Asset-Explorer](https://github.com/Gredwitch/Dagor-Asset-Explorer)
+
 [Dagor-Asset-Explorer-Tools](https://github.com/Gredwitch/Dagor-Asset-Explorer-Tools)
+
 [WT-Tools](https://github.com/klensy/wt-tools)
 
 Credits:
 Creator of WTMRP and guides: Xameel (gamelsz)
+
 Creator of Dagor-Asset-Explorer and Dagor-Asset-Explorer-Tools: Gredwitch
+
 Creator of base textures exporter (WT-Tools): klensy
+
 Help with research: nvrbts
