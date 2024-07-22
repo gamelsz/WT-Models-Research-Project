@@ -37,7 +37,7 @@ Of course there are more files for each model, for example as xxx_dm which also 
 # 2. Required software
 
 Software you need:
-- WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
+- WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build](https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
 - Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
 
 Tools to export 3D models:
