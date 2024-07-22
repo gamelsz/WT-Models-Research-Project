@@ -27,6 +27,7 @@ Inside .grp file there are files like:
 - vehicle_name.animtree : animations
 - vehicle_name.collision : nothing else to say, just an collision model of a vehicle (VISIBLE IN CDK)
 - vehicle_name.physobj : contains physics data
+
 Of course there are more files for each model, for example as xxx_dm which also are splitted into files mentioned above. For example damaged model (elements that get damaged visually during game) or xray model (visible in game as interior in damage camera)
 
 .dxp (DDSx Pack) contain a textures compressed into DDSx file format. They can be easily exported from game files with a converter or from CDK software.
@@ -35,7 +36,7 @@ Of course there are more files for each model, for example as xxx_dm which also 
 # 2. Required software
 
 Software you need:
-WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe)
+WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
 Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
 
 Tools to export 3D models:
