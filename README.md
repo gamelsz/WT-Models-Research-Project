@@ -1,2 +1,89 @@
-# WT Models exporting research by gamelsz
-All knowledge about WT models you need!
+# WTMRP War Thunder Models Research Project
+
+All knowledge about WT models methods you need!
+
+REMEMBER THIS PROJECT IS STILL UNDER DEVELOPMENT AND MAY CONTAIN NOT CONFIRMED OR INCOMPLETE INFORMATIONS
+REMEMBER EXPORTING THE MODELS FROM GAME IS PROHIBITED AND I DO NOT ENCOURAGE ANYBODY TO DO THIS.
+
+Credits to original creators of things mentioned here will be available at the end of this README.md file
+
+This repository is simply a collection of knowledge about working around 3D models from War Thunder
+
+# 1. File formats (TODO)
+
+Most of vehicle models from WT are stored in:
+
+```
+C:\WarThunder\content\base\res
+```
+
+This rule apply to all vehicle types and maps but for now, we will focus on "Tanks" folder, because that's why this project was created.
+Inside the "Tanks" folder of directory mentioned above, we got all vehicles present in game. They are inside .grp files.
+
+.grp (Game Resource Pack) file is a specific file format that contains all 3D data about the vehicle. This type of file can be opened with 2 programs we will talk about later.
+Inside .grp file there are files like:
+- vehicle_name.dynmodel : simply just an 3D model of a vehicle, contains meshes and textures (VISIBLE IN CDK)
+- vehicle_name.anim.anim : contain animations of a vehicle. Can be opened with Autodesk Maya.
+- vehicle_name.animtree : animations
+- vehicle_name.collision : nothing else to say, just an collision model of a vehicle (VISIBLE IN CDK)
+- vehicle_name.physobj : contains physics data
+Of course there are more files for each model, for example as xxx_dm which also are splitted into files mentioned above. For example damaged model (elements that get damaged visually during game) or xray model (visible in game as interior in damage camera)
+
+.dxp (DDSx Pack) contain a textures compressed into DDSx file format. They can be easily exported from game files with a converter or from CDK software.
+.blk (Block file) is a format file that can be edited without any special decompressing methods. These files contain things such as settings of game, or textures names switching. Used mostly by 2D modders.
+
+# 2. Required software
+
+Software you need:
+WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build] (https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe)
+Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
+
+Tools to export 3D models:
+(EASY WAY) Ninja Ripper: Fan made software that can export 3D models from most of games. It can export 3D models from CDK. Require special Blender Plug-In installed.
+(HARD WAY) Dagor Asset Explorer: Fan made software that can dig into .grp files and export nearly everything from them.
+
+# 3. Exporting via Ninja Ripper (Easy)
+Follow the steps written below (tutorial for Blender version):
+1. Download and install Ninja Ripper
+2. Download and install Ninja Ripper Addon for Blender (or 3ds Max)
+3. Run the Ninja Ripper and add "WarThunder\WarThunderCDK\assetviewer.cmd" as a working directory (CDK location in files)
+4. Run the CDK from Ninja Ripper
+5. Find a vehicle you want to export and open .dynmodel file in CDK
+6. Change the FOV to 45 degrees
+7. Go manually to a top view of a model
+8. Click "PrtSc" key, and wait for the software to rip model (this may take up to 10 minutes, but usually it's way faster)
+9. Open Blender and choose Ninja Ripper World Space as Import option. Go to directory where your rip files are stored (frame_0)
+10. Wait for Blender to load all meshes (it may take few minutes). When everything is loaded, delete not necessary meshes on scene and start working with the vehicle.
+11. Do scaling work and UV adjustment
+
+This way isn't the best, but is enough if you simply want a models from game to 3D print or as a reference.
+
+Now the hard part begins!
+
+# 4. Setting up the "Dagor Asset Explorer" (Hard)
+TODO
+
+# 5. Exporting from game via Dagor Asset Explorer
+Follow the steps written below (tutorial for Blender version):
+1. Run the Explorer exe and add a location of your .grp file
+2. Click on any part of model that you want to export and click export to DMF (recommended, contain full skeleton) or .obj (only mesh)
+3. Download and install "Dagor Asset Explorer Tools". It's a Blender plugin that will allow you to open DMF and DPL files
+4. Simply import the files.
+
+# 6. Importing the models into CDK
+TODO
+
+# 7. Getting textures (LQ & HQ & FQ)
+TODO
+
+# Original files:
+
+[Dagor-Asset-Explorer](https://github.com/Gredwitch/Dagor-Asset-Explorer)
+[Dagor-Asset-Explorer-Tools](https://github.com/Gredwitch/Dagor-Asset-Explorer-Tools)
+[WT-Tools](https://github.com/klensy/wt-tools)
+
+Credits:
+Creator of WTMRP and guides: Xameel (gamelsz)
+Creator of Dagor-Asset-Explorer and Dagor-Asset-Explorer-Tools: Gredwitch
+Creator of base textures exporter (WT-Tools): klensy
+Help with research: nvrbts
