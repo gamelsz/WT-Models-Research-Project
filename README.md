@@ -63,12 +63,18 @@ This way isn't the best, but is enough if you simply want a models from game to 
 Now the hard part begins!
 
 # 4. Setting up the "Dagor Asset Explorer" (Hard)
-TODO
+1. Download, install and add to PATH the Python (tested on 3.12.4)
+2. Install Pyinstaller
+3. Go to main DAE Tool directory and install requirements.txt
+4. Go to main DAE Tool directory\src\dae and type ```pyinstaller -p "./gui;./util;./parse" -F __main__.py -n DagorAssetExplorer```
+5. Download, install and add to PATH the GCC compiler (if you don't have one)
+6. Go to main DAE Tool directory\src\intrinsics and type ```gcc -shared -Wall .\dae_intrinsics.c -o ..\bin\dae_intrinsics.dll```
+7. Copy the .exe to main DAE Tool directory and run it
 
 # 5. Exporting from game via Dagor Asset Explorer
 Follow the steps written below (tutorial for Blender version):
 1. Run the Explorer exe and add a location of your .grp file
-2. Click on any part of model that you want to export and click export to DMF (recommended, contain full skeleton) or .obj (only mesh)
+2. Click on any part of model that you want to export and click export to DMF (recommended, contain full skeleton and splitted models) or .obj (only mesh)
 3. Download and install "Dagor Asset Explorer Tools". It's a Blender plugin that will allow you to open DMF and DPL files
 4. Simply import the files.
 
@@ -76,6 +82,11 @@ Follow the steps written below (tutorial for Blender version):
 TODO
 
 # 7. Getting textures (LQ & HQ & FQ)
+1. Run the WT CDK
+2. Search for a vehicle you need ("tanks" folder)
+3. Open the .dynmodel and 
+
+# 8. WT Textures Explained
 TODO
 
 # Original files:
