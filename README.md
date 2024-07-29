@@ -1,5 +1,7 @@
 # WTMRP War Thunder Models Research Project
 
+# Under development. Please don't share informations stored here with anyone not included in project.
+
 All knowledge about WT models methods you need!
 
 REMEMBER THIS PROJECT IS STILL UNDER DEVELOPMENT AND MAY CONTAIN NOT CONFIRMED OR INCOMPLETE INFORMATIONS
