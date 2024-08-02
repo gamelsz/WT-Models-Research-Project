@@ -1,12 +1,10 @@
 # WTMRP War Thunder Models Research Project
 
-# Under development. Please don't share informations stored here with anyone not included in project.
-
 All knowledge about WT models methods you need!
 
-REMEMBER THIS PROJECT IS STILL UNDER DEVELOPMENT AND MAY CONTAIN NOT CONFIRMED OR INCOMPLETE INFORMATIONS
+REMEMBER, THIS PROJECT IS STILL UNDER DEVELOPMENT AND MAY CONTAIN NOT CONFIRMED, FALSE OR INCOMPLETE INFORMATIONS
 
-REMEMBER EXPORTING THE MODELS FROM GAME IS PROHIBITED AND I DO NOT ENCOURAGE ANYBODY TO DO THIS.
+REMEMBER, EXPORTING THE MODELS FROM GAME IS PROHIBITED AND I DO NOT ENCOURAGE ANYBODY TO DO THIS.
 
 Credits to original creators of things mentioned here will be available at the end of this README.md file
 
@@ -39,7 +37,7 @@ Of course there are more files for each model, for example as xxx_dm which also 
 # 2. Required software
 
 Software you need:
-- WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 6.12.2023 build](https://cdk.warthunder.com/WarThunderCDK_2023_12_05__23_57.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
+- WarThunder CDK: The most important software is WarThunder CDK. It's public, and can be easily found in the Web [Download 26.07.2024 build](https://cdk.warthunder.com/WarThunderCDK_2024_07_24__17_35.exe). Remember to have WT installed from official site, in main hard drive catalogue! 
 - Blender/3ds Max: any 3D software that is supported by Ninja Ripper File format (Plugin) and DMF + DPL file formats (Plugin). Blender (free) and 3ds Max(paid) are the most popular.
 
 Tools to export 3D models:
@@ -60,11 +58,11 @@ Follow the steps written below (tutorial for Blender version):
 10. Wait for Blender to load all meshes (it may take few minutes). When everything is loaded, delete not necessary meshes on scene and start working with the vehicle.
 11. Do scaling work and UV adjustment
 
-This way isn't the best, but is enough if you simply want a models from game to 3D print or as a reference.
+This way isn't the best, but is enough if you simply want a models from game to 3D print or as a reference to model them yourself.
 
 Now the hard part begins!
 
-# 4. Setting up the "Dagor Asset Explorer" (Hard)
+# 4. Setting up the "Dagor Asset Explorer" (Hard and illegal)
 1. Download, install and add to PATH the Python (tested on 3.12.4)
 2. Install Pyinstaller
 3. Go to main DAE Tool directory and install requirements.txt
@@ -78,7 +76,7 @@ Follow the steps written below (tutorial for Blender version):
 1. Run the Explorer exe and add a location of your .grp file
 2. Click on any part of model that you want to export and click export to DMF (recommended, contain full skeleton and splitted models) or .obj (only mesh)
 3. Download and install "Dagor Asset Explorer Tools". It's a Blender plugin that will allow you to open DMF and DPL files
-4. Simply import the files.
+4. Simply import the files into editor.
 
 # 6. Importing the models into CDK
 TODO
@@ -86,9 +84,18 @@ TODO
 # 7. Getting textures (LQ & HQ & FQ)
 1. Run the WT CDK
 2. Search for a vehicle you need ("tanks" folder)
-3. Open the .dynmodel and 
+3. Open the .dynmodel and open right tab of a editor
+4. Choose quality LOD0 and click one by one on textures to export them.
+5. Quality of textures depend on client version you have installed. I highly recommend downloading full client (~60GB) for good quality of textures with resonable space used.
 
 # 8. WT Textures Explained
+There are 3 main types of textures in game + one special.
+- nation_name_c.dds : destroyed texture of a component. Alpha channel contain mask that are overlapped by special texture.
+- nation_name_ao.dds : ambient oculussion texture. Since it's only lightmap, it doesn't need to be in same resolution as other textures.
+- nation_name_n.dds : combined metallic map, normal map and roughness. R-roughness, G-OpenGL NM Green, B-metallic, Alpha-OpenGL NM Red.
+- nation_camo.dds : overlaps the "xxx_c" texture by the white color.
+
+# 9. File formats for dataminers 
 TODO
 
 # Original files:
@@ -106,4 +113,6 @@ Creator of Dagor-Asset-Explorer and Dagor-Asset-Explorer-Tools: Gredwitch
 
 Creator of base textures exporter (WT-Tools): klensy
 
-Help with research: nvrbts
+Help with research: nvrbts (MuzTVForever)
+
+Last updated: 02.08.2024
